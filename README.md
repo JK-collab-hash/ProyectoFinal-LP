@@ -17,7 +17,6 @@ Pasos de instalación:
 
 ### Ejecución
 
-´´´
+```python
 python main.py
-´´´
-
+```
